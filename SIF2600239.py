@@ -16,6 +16,11 @@ while student_name == "":
     print("Name cannot be empty. Please try again.")
     student_name = input("Enter student name: ").strip()
 
+students_course = input("Enter student' course name: ").strip()
+while students_course == "":
+    print("Course name cannot be empty. Please try again.")
+    students_course = input("Enter student's course name: ").strip()
+
 while True:
     try:
         total_classes = int(input("Enter total classes held: "))
@@ -44,6 +49,7 @@ attendance_percentage = (classes_attended / total_classes) * 100
 
 print("\n======================================")
 print(f"Student Name: {student_name}")
+print(f"Student Name: {students_course}")
 print(f"Attendance Percentage: {attendance_percentage:.2f}%")
 
 if attendance_percentage >= 75:
